@@ -110,6 +110,25 @@ section{padding:84px 0}
 .faq summary::after{content:"+";float:right;color:var(--gold)}
 .faq details[open] summary::after{content:"–"}
 .faq p{max-width:46rem;color:#454033;margin-top:10px}
+.signup{background:var(--paper2);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.signup-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+.signup-intro p{color:#454033;max-width:32rem}
+.signup-intro ul{list-style:none;padding:0;margin-top:22px}
+.signup-intro li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:600}
+.signup-intro li::before{content:"— ";color:var(--gold);font-weight:700}
+form.precad{background:var(--paper);border:2px solid var(--ink);padding:34px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:7px}
+.field label small{color:#6b6455;font-weight:500}
+.field input,.field select,.field textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:3px;padding:13px 14px}
+.field textarea{resize:vertical;min-height:92px}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.field [aria-invalid="true"]{border-color:#b3261e;background:#fff6f5}
+.ferr{display:none;color:#b3261e;font-size:.92rem;font-weight:600;margin-top:6px}
+.ferr.show{display:block}
+form.precad button{border:0;cursor:pointer;font:inherit;width:100%;justify-content:center}
+.form-note{font-size:.92rem;color:#6b6455;margin-top:14px;text-align:center}
 .final{background:var(--gold2);padding:76px 0}
 .final h2{font-size:clamp(2.8rem,6vw,5rem);max-width:14ch}
 .final p{font-size:1.18rem;max-width:36rem;margin:16px 0 28px}
@@ -132,8 +151,9 @@ footer a{color:var(--paper)}
 .results{grid-template-columns:1fr 1fr}
 section{padding:58px 0}
 .float-wa{padding:13px 17px;font-size:.95rem}
+.signup-grid{grid-template-columns:1fr;gap:34px}
 }
-@media(max-width:520px){.results{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.sec-head{grid-template-columns:1fr;gap:10px}}
+@media(max-width:520px){.results{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.sec-head{grid-template-columns:1fr;gap:10px}.frow{grid-template-columns:1fr}form.precad{padding:24px 20px}}
 @media(prefers-reduced-motion:reduce){.strip-track{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -142,7 +162,7 @@ section{padding:58px 0}
 <img src="images/logo.webp" alt="Logotipo Leãoteam">
 <div class="brand">Isaías Leão<small>Personal Trainer · Leãoteam</small></div>
 <nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#modalidades">Presencial e online</a><a href="#resultados">Resultados</a><a href="#faq">Dúvidas</a></nav>
-<a class="btn wa" style="margin-left:auto" href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">Avaliação gratuita</a>
+<a class="btn wa" style="margin-left:auto" href="#pre-cadastro">Avaliação gratuita</a>
 </div></header>
 
 <main>
@@ -152,7 +172,7 @@ section{padding:58px 0}
 <h1>Treino com método. <em>Resultado com direção.</em></h1>
 <p class="lead">Hipertrofia, emagrecimento, estética feminina e treino 50+ com acompanhamento individualizado — presencial em academias e condomínios de Manaus ou online pelo app MFIT. Comece pela avaliação inicial gratuita e decida com clareza.</p>
 <div class="cta-row">
-<a class="btn wa" href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">Agendar avaliação gratuita</a>
+<a class="btn wa" href="#pre-cadastro">Agendar avaliação gratuita</a>
 <a class="btn ghost" href="#modalidades">Ver como funciona</a>
 </div>
 <p class="note">CREF 007709-G/AM · 4x campeão Overall · Valores pelo WhatsApp, sem compromisso</p>
@@ -257,11 +277,77 @@ section{padding:58px 0}
 <div id="faqList"></div>
 </div></section>
 
+<section class="signup" id="pre-cadastro"><div class="wrap">
+<div class="sec-head reveal"><div class="sec-num">06</div><div><p class="eyebrow">Pré-cadastro</p><h2>Avaliação inicial gratuita</h2></div></div>
+<div class="signup-grid">
+<div class="signup-intro reveal">
+<p>Preencha em menos de um minuto e chegue ao WhatsApp já com tudo organizado: quem você é, qual é o seu objetivo e quando você pode treinar. Assim o Isaías responde direto ao ponto, com horários e valores para o seu caso.</p>
+<ul>
+<li>Avaliação inicial gratuita e sem compromisso</li>
+<li>Presencial em Manaus ou online para todo o Brasil</li>
+<li>Resposta no horário de atendimento: seg–sex, 7h–21h</li>
+</ul>
+<p style="margin-top:22px">Ao enviar, o WhatsApp abre com a mensagem pronta — é só conferir e confirmar. <strong>Seus dados vão direto para o Isaías</strong>; nada fica guardado neste site.</p>
+</div>
+<form class="precad reveal" id="precadForm" novalidate>
+<div class="frow">
+<div class="field">
+<label for="pc-nome">Seu nome *</label>
+<input id="pc-nome" name="nome" type="text" autocomplete="name" placeholder="Como o Isaías pode te chamar?" required>
+<p class="ferr" id="err-nome">Informe seu nome.</p>
+</div>
+<div class="field">
+<label for="pc-whats">Seu WhatsApp *</label>
+<input id="pc-whats" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(92) 9 9999-9999" required>
+<p class="ferr" id="err-whats">Informe um WhatsApp válido com DDD.</p>
+</div>
+</div>
+<div class="field">
+<label for="pc-objetivo">Qual é o seu objetivo? *</label>
+<select id="pc-objetivo" name="objetivo" required>
+<option value="">Selecione o objetivo principal</option>
+<option>Hipertrofia / ganho de massa</option>
+<option>Emagrecimento / definição</option>
+<option>Estética feminina</option>
+<option>Treino 50+</option>
+<option>Consultoria online</option>
+<option>Personal presencial</option>
+</select>
+<p class="ferr" id="err-objetivo">Selecione seu objetivo.</p>
+</div>
+<div class="frow">
+<div class="field">
+<label for="pc-formato">Formato preferido</label>
+<select id="pc-formato" name="formato">
+<option value="">Ainda não sei</option>
+<option>Presencial em Manaus</option>
+<option>Online (app MFIT)</option>
+</select>
+</div>
+<div class="field">
+<label for="pc-local">Bairro ou academia <small>(se presencial)</small></label>
+<input id="pc-local" name="local" type="text" placeholder="Ex.: Ponta Negra, Cia Athletica…">
+</div>
+</div>
+<div class="field">
+<label for="pc-horario">Melhor horário para treinar</label>
+<input id="pc-horario" name="horario" type="text" placeholder="Ex.: seg, qua e sex às 6h">
+</div>
+<div class="field">
+<label for="pc-msg">Mensagem <small>(opcional)</small></label>
+<textarea id="pc-msg" name="mensagem" placeholder="Conte algo importante: rotina, limitação, experiência…"></textarea>
+</div>
+<button class="btn wa" type="submit">Enviar pré-cadastro pelo WhatsApp</button>
+<p class="form-note">O envio acontece pelo WhatsApp, direto para o Isaías. Nenhum dado é coletado ou armazenado neste site.</p>
+</form>
+</div>
+</div></section>
+
 <div class="final"><div class="wrap reveal">
 <p class="eyebrow" style="color:var(--ink)">Avaliação inicial gratuita</p>
 <h2>Seu futuro agradece o esforço de hoje</h2>
 <p>Chame no WhatsApp, diga seu objetivo e receba os valores e horários disponíveis para o seu caso. Sem compromisso: a decisão é sua, com todas as informações na mão.</p>
-<a class="btn" href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">Falar com o Isaías agora</a>
+<a class="btn" href="#pre-cadastro">Fazer meu pré-cadastro gratuito</a>
 </div></div>
 </main>
 
@@ -301,6 +387,28 @@ const faqs=[
 ['Preciso ter experiência para começar?','Não. O atendimento vai do iniciante ao avançado, para homens e mulheres, incluindo o público 50+. Menores de 18 anos somente com responsável.'],
 ['Quanto tempo dura cada treino?','Os treinos presenciais são objetivos, de 45 a 60 minutos, com alta intensidade e estímulo mecânico real — pensado para quem tem rotina ocupada.']];
 document.getElementById('faqList').innerHTML=faqs.map(f=>`<details class="reveal"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+document.getElementById('precadForm').addEventListener('submit',e=>{
+e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const nome=v('pc-nome'),whats=v('pc-whats'),objetivo=v('pc-objetivo');
+const digits=whats.replace(/\D/g,'');
+const checks=[['pc-nome','err-nome',nome.length>=2],['pc-whats','err-whats',digits.length>=10&&digits.length<=13],['pc-objetivo','err-objetivo',objetivo!=='']];
+let firstBad=null;
+checks.forEach(([fid,eid,ok])=>{
+document.getElementById(fid).setAttribute('aria-invalid',ok?'false':'true');
+document.getElementById(eid).classList.toggle('show',!ok);
+if(!ok&&!firstBad)firstBad=fid;
+});
+if(firstBad){document.getElementById(firstBad).focus();return;}
+const lines=['Olá, Isaías! Fiz meu pré-cadastro no site para a avaliação inicial gratuita.','',
+'Nome: '+nome,'WhatsApp: '+whats,'Objetivo: '+objetivo];
+const formato=v('pc-formato'),local=v('pc-local'),horario=v('pc-horario'),msg=v('pc-msg');
+if(formato)lines.push('Formato preferido: '+formato);
+if(local)lines.push('Bairro/academia: '+local);
+if(horario)lines.push('Melhor horário: '+horario);
+if(msg)lines.push('Mensagem: '+msg);
+window.open('https://wa.me/5592993148711?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
