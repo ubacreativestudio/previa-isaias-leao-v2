@@ -108,12 +108,21 @@ section{padding:84px 0}
 .step{padding:26px 22px 8px 0}
 .step b{font-family:"Barlow Condensed",sans-serif;font-size:3rem;color:var(--gold)}
 .step h3{font-size:1.6rem;margin:6px 0}
-.results{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.result{background:#fff7;border:1px solid var(--line);padding:14px}
-.result .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.result figure img{width:100%;height:230px;object-fit:cover;object-position:top}
-.result figcaption{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6b6455;padding-top:5px}
-.result h3{font-size:1.55rem;margin-top:14px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.result{background:#fff7;border:1px solid var(--line);padding:18px}
+.result .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.result figure{margin:0}
+.result .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.result figure img{width:100%;height:440px;object-fit:cover;object-position:top;display:block}
+.result figcaption{font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:9px 6px;background:var(--ink);color:var(--paper)}
+.result figure.after figcaption{background:var(--gold2);color:var(--ink)}
+.results-hint{font-weight:700;color:var(--gold);margin-top:10px}
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:min(94vw,720px)}
+dialog.lightbox::backdrop{background:#000c}
+dialog.lightbox img{width:100%;max-height:86vh;object-fit:contain;display:block;background:#111}
+dialog.lightbox .lb-cap{background:var(--ink);color:var(--paper);font-family:"Barlow Condensed",sans-serif;font-size:1.3rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:12px}
+dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:48px;height:48px;border:0;border-radius:50%;background:var(--gold2);color:var(--ink);font-size:1.4rem;font-weight:700;cursor:pointer}
+.result h3{font-size:1.9rem;margin-top:16px}
 .result .meta{color:var(--gold);font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
 .result p{font-size:.95rem;color:#454033;margin-top:6px}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:52px}
@@ -190,7 +199,8 @@ footer a{color:var(--paper)}
 .service{grid-template-columns:44px 1fr;gap:12px}
 .service p,.service a{grid-column:2}
 .steps{grid-template-columns:1fr 1fr}
-.results{grid-template-columns:1fr 1fr}
+.results{grid-template-columns:1fr 1fr;gap:20px}
+.result figure img{height:350px}
 section{padding:58px 0}
 .float-wa{padding:13px 17px;font-size:.95rem}
 .signup-grid{grid-template-columns:1fr;gap:34px}
@@ -240,10 +250,12 @@ section[id]{scroll-margin-top:68px}
 .step b{font-size:2.2rem}
 .step h3{font-size:1.28rem}
 .step p{font-size:.94rem}
-.results{grid-template-columns:1fr;gap:16px}
-.result{padding:12px}
-.result figure img{height:205px}
-.result h3{font-size:1.4rem;margin-top:12px}
+.results{grid-template-columns:1fr;gap:20px}
+.result{padding:14px}
+.result .pair{gap:8px}
+.result figure img{height:330px}
+.result figcaption{font-size:1.05rem;padding:8px 4px}
+.result h3{font-size:1.65rem;margin-top:14px}
 .result .meta{font-size:.8rem}
 .who{gap:30px}
 .who img{height:330px!important}
@@ -274,7 +286,7 @@ footer{padding:38px 0 118px}
 .authority img{height:350px}
 .sec-head h2{font-size:1.9rem}
 .mode h3{font-size:1.8rem}
-.result figure img{height:185px}
+.result figure img{height:300px}
 .brand{font-size:.98rem}
 .brand small{font-size:.5rem;letter-spacing:.1em}
 .nav{gap:7px}
@@ -373,7 +385,7 @@ footer{padding:38px 0 118px}
 </div></section>
 
 <section id="resultados" style="padding-top:0"><div class="wrap">
-<div class="sec-head reveal"><div class="sec-num">04</div><div><p class="eyebrow">Resultados reais</p><h2>Alunos que confiaram no processo</h2><p>Casos reais publicados pelo Isaías. Resultado individual varia conforme constância, rotina e acompanhamento — por isso o plano é individualizado.</p></div></div>
+<div class="sec-head reveal"><div class="sec-num">04</div><div><p class="eyebrow">Resultados reais</p><h2>Alunos que confiaram no processo</h2><p>Casos reais publicados pelo Isaías. Resultado individual varia conforme constância, rotina e acompanhamento — por isso o plano é individualizado.</p><p class="results-hint">Toque em qualquer foto para ampliar e ver a diferença de perto.</p></div></div>
 <div class="results" id="results"></div>
 </div></section>
 
@@ -522,6 +534,7 @@ footer{padding:38px 0 118px}
 
 <a class="float-wa" href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">WhatsApp · Avaliação gratuita</a>
 
+<dialog class="lightbox" id="lightbox" aria-label="Foto ampliada"><button type="button" class="lb-close" id="lbClose" aria-label="Fechar">×</button><img id="lbImg" alt=""><div class="lb-cap" id="lbCap"></div></dialog>
 <script>
 const WA='https://wa.me/5592993148711?text=';
 const stripItems=['Avaliação inicial gratuita','Presencial em Manaus','Consultoria online · App MFIT','4x campeão Overall','CREF 007709-G/AM','Hipertrofia e emagrecimento'];
@@ -540,7 +553,11 @@ const results=[
 ['Jair Netto','Recomposição corporal · 8 meses','jair','Perda de gordura combinada com ganho de massa magra em trabalho contínuo.'],
 ['Monique Soares','Emagrecimento estratégico · 4 meses','monique','Redução de medidas e queima de gordura preservando massa magra.']];
 const ext={whaglas:'jpg',isadora:'jpg',jair:'webp',monique:'jpg'};
-document.getElementById('results').innerHTML=results.map(r=>`<article class="result reveal"><div class="pair"><figure><img src="images/${r[2]}-antes.${ext[r[2]]}" alt="Antes — ${r[0]}" loading="lazy"><figcaption>Antes</figcaption></figure><figure><img src="images/${r[2]}-depois.${ext[r[2]]}" alt="Depois — ${r[0]}" loading="lazy"><figcaption>Depois</figcaption></figure></div><h3>${r[0]}</h3><p class="meta">${r[1]}</p><p>${r[3]}</p></article>`).join('');
+document.getElementById('results').innerHTML=results.map(r=>`<article class="result reveal"><div class="pair"><figure><button type="button" class="zoom" data-full="images/${r[2]}-antes.${ext[r[2]]}" data-cap="Antes — ${r[0]}" aria-label="Ampliar foto do antes de ${r[0]}"><img src="images/${r[2]}-antes.${ext[r[2]]}" alt="Antes — ${r[0]}" loading="lazy"></button><figcaption>Antes</figcaption></figure><figure class="after"><button type="button" class="zoom" data-full="images/${r[2]}-depois.${ext[r[2]]}" data-cap="Depois — ${r[0]}" aria-label="Ampliar foto do depois de ${r[0]}"><img src="images/${r[2]}-depois.${ext[r[2]]}" alt="Depois — ${r[0]}" loading="lazy"></button><figcaption>Depois</figcaption></figure></div><h3>${r[0]}</h3><p class="meta">${r[1]}</p><p>${r[3]}</p></article>`).join('');
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+document.querySelectorAll('.result .zoom').forEach(b=>b.addEventListener('click',()=>{lbImg.src=b.dataset.full;lbImg.alt=b.dataset.cap;lbCap.textContent=b.dataset.cap;lb.showModal();}));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+document.getElementById('lbClose').addEventListener('click',()=>lb.close());
 const faqs=[
 ['Onde você atende presencialmente?','Em academias e condomínios de Manaus — Adrianópolis, Morada do Sol, Ponta Negra, Alphaville, Vieiralves e Dom Pedro — incluindo Cia Athletica e Live Club. Outros locais, dependendo da localização: pergunte no WhatsApp.'],
 ['Quais são os horários?','Presencial de segunda a sexta, das 5h às 21h; sábado e domingo com hora-aula agendada. Consultoria online e respostas no WhatsApp de segunda a sexta, das 7h às 21h.'],
