@@ -157,10 +157,11 @@ form.precad button{border:0;cursor:pointer;font:inherit;width:100%;justify-conte
 .final h2{font-size:clamp(2.8rem,6vw,5rem);max-width:14ch}
 .final p{font-size:1.18rem;max-width:36rem;margin:16px 0 28px}
 
-.final-grid{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
+.final-grid{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center}
 .final-grid>*{min-width:0}
-.final-logo{background:var(--ink);border:2px solid var(--ink);padding:34px;display:flex;align-items:center;justify-content:center}
-.final-logo img{width:100%;max-width:240px;height:auto}
+.final-logo{background:#000;border:2px solid var(--ink);padding:40px 34px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.final-logo img{width:180px;max-width:100%;height:auto;mix-blend-mode:screen}
+.final-logo span{color:var(--paper);font-family:Sora,sans-serif;font-weight:800;letter-spacing:.22em;font-size:.85rem;text-transform:uppercase}
 @media(max-width:860px){.final-grid{grid-template-columns:1fr;gap:0}.final-logo{display:none}}
 footer{background:var(--ink);color:#cfc8b8;padding:44px 0 110px}
 .foot{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
@@ -455,13 +456,13 @@ footer{padding:38px 0 118px}
 </div></section>
 
 <div class="final"><div class="wrap final-grid reveal">
-<div class="final-logo"><img src="images/logo.webp" alt="Logotipo Leão Team — Isaías Leão Personal Trainer"></div>
 <div>
 <p class="eyebrow" style="color:var(--ink)">Avaliação inicial gratuita</p>
 <h2>Seu futuro agradece o esforço de hoje</h2>
 <p>Chame no WhatsApp, diga seu objetivo e receba os valores e horários disponíveis para o seu caso. Sem compromisso: a decisão é sua, com todas as informações na mão.</p>
 <a class="btn" href="#pre-cadastro">Fazer meu pré-cadastro gratuito</a>
 </div>
+<div class="final-logo"><img src="images/logo-leao-team.webp" width="180" height="180" alt="Logotipo Leão Team — Isaías Leão Personal Trainer"><span>Leão Team</span></div>
 </div></div>
 
 <section class="media" id="midias"><div class="wrap">
