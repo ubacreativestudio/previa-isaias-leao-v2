@@ -183,9 +183,22 @@ form.precad button{border:0;cursor:pointer;font:inherit;width:100%;justify-conte
 .final-inner{max-width:860px;margin:0 auto;text-align:center}
 .final-inner h2{margin:0 auto}
 .final-inner p{margin-left:auto;margin-right:auto}
-footer{background:var(--ink);color:#cfc8b8;padding:44px 0 110px}
-.foot{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
-footer a{color:var(--paper)}
+footer{background:var(--ink);color:#cfc8b8;padding:64px 0 0;border-top:4px solid var(--gold2)}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:44px}
+.foot>*{min-width:0}
+.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.foot-brand img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.foot-brand strong{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;font-weight:700;text-transform:uppercase;line-height:1;color:var(--paper);display:block}
+.foot-brand small{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.foot p{font-size:.96rem;max-width:24rem}
+.foot h3{font-family:"Barlow Condensed",sans-serif;font-size:1.25rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--paper);margin-bottom:14px}
+.foot ul{list-style:none;padding:0}
+.foot li{margin:9px 0;font-size:.96rem}
+footer a{color:var(--paper);text-decoration:none}
+footer a:hover{color:var(--gold2)}
+.foot-bar{border-top:1px solid #ffffff24;padding:20px 0 104px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;align-items:center;font-size:.9rem;color:#a79f8c}
+.foot-bar .credit a{color:var(--gold2);font-weight:700}
+.foot-bar .credit a:hover{color:var(--paper);text-decoration:underline}
 .float-wa{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:999px;box-shadow:0 10px 30px #0004;transition:opacity .25s ease,transform .25s ease}
 .float-wa.hide{opacity:0;pointer-events:none;transform:translateY(12px)}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
@@ -205,6 +218,7 @@ footer a{color:var(--paper)}
 section{padding:58px 0}
 .float-wa{padding:13px 17px;font-size:.95rem}
 .signup-grid{grid-template-columns:1fr;gap:34px}
+.foot{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
 .wrap{padding:0 16px}
@@ -277,8 +291,14 @@ form.precad button{min-height:56px;font-size:1rem;line-height:1.25;padding:14px 
 .final h2{font-size:2.65rem}
 .final p{font-size:1.05rem}
 .final .btn{width:100%}
-footer{padding:38px 0 118px}
-.foot{flex-direction:column;gap:18px}
+footer{padding:46px 0 0}
+.foot{grid-template-columns:1fr 1fr;gap:30px 22px;padding-bottom:34px}
+.foot>div:first-child{grid-column:1/-1}
+.foot-brand img{width:48px;height:48px}
+.foot-brand strong{font-size:1.6rem}
+.foot li{margin:6px 0}
+.foot li a{display:inline-flex;align-items:center;min-height:40px}
+.foot-bar{flex-direction:column;align-items:flex-start;gap:6px;padding:18px 0 116px}
 .float-wa{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:12px 16px;font-size:.9rem;min-height:48px;display:inline-flex;align-items:center}
 }
 @media(max-width:400px){
@@ -527,16 +547,56 @@ footer{padding:38px 0 118px}
 
 </main>
 
-<footer><div class="wrap foot">
-<div><strong style="color:var(--paper)">Isaías Leão — Leãoteam</strong><br>Personal Trainer · CREF 007709-G/AM<br>Manaus/AM e consultoria online para todo o Brasil</div>
-<div>WhatsApp: <a href="https://wa.me/5592993148711" target="_blank" rel="noopener">(92) 99314-8711</a><br>Instagram: <a href="https://www.instagram.com/isaiasleaov/" target="_blank" rel="noopener">@isaiasleaov</a></div>
-<div>Presencial: seg–sex 5h–21h · sáb/dom agendado<br>Online: seg–sex 7h–21h<br>Pagamento: Pix, débito ou dinheiro</div>
-</div></footer>
+<footer>
+<div class="wrap foot">
+<div>
+<div class="foot-brand"><img src="images/logo.webp" alt="Logo Leão Team — Isaías Leão" loading="lazy"><div><strong>Isaías Leão</strong><small>Leão Team · Personal Trainer</small></div></div>
+<p>Treino com método e resultado com direção. Presencial em Manaus e consultoria online para todo o Brasil, com avaliação inicial gratuita.</p>
+<p style="margin-top:12px">CREF 007709-G/AM · 4x campeão Overall</p>
+</div>
+<nav aria-label="Navegação do rodapé">
+<h3>Navegação</h3>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#modalidades">Presencial e online</a></li>
+<li><a href="#resultados">Resultados</a></li>
+<li><a href="#pre-cadastro">Pré-cadastro gratuito</a></li>
+<li><a href="#faq">Dúvidas frequentes</a></li>
+</ul>
+</nav>
+<div>
+<h3>Contato e mídias</h3>
+<ul>
+<li>WhatsApp: <a href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">(92) 99314-8711</a></li>
+<li>Instagram: <a href="https://www.instagram.com/isaiasleaov/" target="_blank" rel="noopener">@isaiasleaov</a></li>
+<li>Equipe: <a href="https://www.instagram.com/leaoteam_/" target="_blank" rel="noopener">@leaoteam_</a></li>
+<li>Threads: <a href="https://www.threads.net/@isaiasleaov" target="_blank" rel="noopener">@isaiasleaov</a></li>
+<li>YouTube: <a href="https://www.youtube.com/@isaiasleaoover4183" target="_blank" rel="noopener">@isaiasleaoover4183</a></li>
+<li><a href="https://search.google.com/local/writereview?placeid=ChIJFZ92E_MSyaYRQbs2f1DCu94" target="_blank" rel="noopener">Avalie no Google</a></li>
+</ul>
+</div>
+<div>
+<h3>Atendimento</h3>
+<ul>
+<li>Manaus/AM — Adrianópolis, Morada do Sol, Ponta Negra, Alphaville, Vieiralves e Dom Pedro</li>
+<li>Presencial: seg–sex, 5h–21h · sáb/dom com hora-aula agendada</li>
+<li>Consultoria online: seg–sex, 7h–21h, para todo o Brasil</li>
+<li>Pagamento: Pix, cartão de débito ou dinheiro</li>
+</ul>
+</div>
+</div>
+<div class="wrap foot-bar">
+<span>© <span id="year">2026</span> Isaías Leão — Leão Team. Todos os direitos reservados.</span>
+<span class="credit">Site feito pela <a href="https://www.sitesprofissionais.ubacreative.com.br" target="_blank" rel="noopener">Ubá Creative Digital</a></span>
+</div>
+</footer>
 
 <a class="float-wa" href="https://wa.me/5592993148711?text=Ol%C3%A1%2C%20Isa%C3%ADas!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20gratuita." target="_blank" rel="noopener">WhatsApp · Avaliação gratuita</a>
 
 <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada"><button type="button" class="lb-close" id="lbClose" aria-label="Fechar">×</button><img id="lbImg" alt=""><div class="lb-cap" id="lbCap"></div></dialog>
 <script>
+document.getElementById('year').textContent=new Date().getFullYear();
 const WA='https://wa.me/5592993148711?text=';
 const stripItems=['Avaliação inicial gratuita','Presencial em Manaus','Consultoria online · App MFIT','4x campeão Overall','CREF 007709-G/AM','Hipertrofia e emagrecimento'];
 document.getElementById('strip').innerHTML=[...stripItems,...stripItems].map(t=>`<span>${t} <b>◆</b></span>`).join('');
