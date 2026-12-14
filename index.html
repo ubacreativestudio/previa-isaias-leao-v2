@@ -157,12 +157,11 @@ form.precad button{border:0;cursor:pointer;font:inherit;width:100%;justify-conte
 .final h2{font-size:clamp(2.8rem,6vw,5rem);max-width:14ch}
 .final p{font-size:1.18rem;max-width:36rem;margin:16px 0 28px}
 
-.final-grid{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center}
+.final-grid{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:center}
 .final-grid>*{min-width:0}
-.final-logo{background:#000;border:2px solid var(--ink);padding:40px 34px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
-.final-logo img{width:180px;max-width:100%;height:auto;mix-blend-mode:screen}
-.final-logo span{color:var(--paper);font-family:Sora,sans-serif;font-weight:800;letter-spacing:.22em;font-size:.85rem;text-transform:uppercase}
-@media(max-width:860px){.final-grid{grid-template-columns:1fr;gap:0}.final-logo{display:none}}
+.final-lion{display:flex;align-items:center;justify-content:center}
+.final-lion img{width:min(292px,100%);height:auto;filter:drop-shadow(0 16px 20px rgba(20,19,16,.26))}
+@media(max-width:860px){.final-grid{grid-template-columns:1fr;gap:26px}.final-lion{order:-1}.final-lion img{width:148px;filter:drop-shadow(0 10px 14px rgba(20,19,16,.25))}}
 footer{background:var(--ink);color:#cfc8b8;padding:44px 0 110px}
 .foot{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
 footer a{color:var(--paper)}
@@ -462,7 +461,7 @@ footer{padding:38px 0 118px}
 <p>Chame no WhatsApp, diga seu objetivo e receba os valores e horários disponíveis para o seu caso. Sem compromisso: a decisão é sua, com todas as informações na mão.</p>
 <a class="btn" href="#pre-cadastro">Fazer meu pré-cadastro gratuito</a>
 </div>
-<div class="final-logo"><img src="images/logo-leao-team.webp" width="180" height="180" alt="Logotipo Leão Team — Isaías Leão Personal Trainer"><span>Leão Team</span></div>
+<div class="final-lion"><img src="images/cabeca-leao.webp" width="384" height="420" alt="Cabeça de leão, emblema da Leão Team de Isaías Leão"></div>
 </div></div>
 
 <section class="media" id="midias"><div class="wrap">
